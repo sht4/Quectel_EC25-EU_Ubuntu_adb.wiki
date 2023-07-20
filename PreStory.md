@@ -88,7 +88,7 @@ E:  Ad=05(O) Atr=02(Bulk) MxPS= 512 Ivl=0ms
 
 ```
 - after that type in `sudo ls -la /sys/bus/usb/drivers/option/` and wait till next info will appear:
-
+<!--
 ```
 total 0
 drwxr-xr-x  2 root root    0 Jul 20 23:06 .
@@ -103,3 +103,4 @@ lrwxrwxrwx  1 root root    0 Jul 20 23:06 module -> ../../../../module/usbserial
 --w-------  1 root root 4096 Jul 20 23:06 unbind
 
 ```
+-->
