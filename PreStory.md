@@ -39,6 +39,8 @@ Checking EC25-EU module recognition by kernel:
 
 `Bus 001 Device 062: ID 2c7c:0125 Quectel Wireless Solutions Co., Ltd. EC25 LTE modem`
 - type in `sudo dmesg` and try to find down below info:
+<details>
+
 ```
 [259288.882333] pci_bus 0000:3b: Allocating resources
 [259300.437307] usb 1-9: new high-speed USB device number 63 using xhci_hcd
@@ -58,7 +60,11 @@ Checking EC25-EU module recognition by kernel:
 [259300.607985] qmi_wwan 1-9:1.4 wwan0: register 'qmi_wwan' at usb-0000:00:14.0-9, WWAN/QMI device, 52:51:fe:c7:15:90
 
 ```
+</details>
+
 - type in `sudo cat /sys/kernel/debug/usb/devices` and you will see next info:
+<details>
+
 ```
 T:  Bus=01 Lev=01 Prnt=01 Port=08 Cnt=03 Dev#= 63 Spd=480  MxCh= 0
 D:  Ver= 2.00 Cls=ef(misc ) Sub=02 Prot=01 MxPS=64 #Cfgs=  1
@@ -87,8 +93,13 @@ E:  Ad=88(I) Atr=02(Bulk) MxPS= 512 Ivl=0ms
 E:  Ad=05(O) Atr=02(Bulk) MxPS= 512 Ivl=0ms
 
 ```
+
+</details>
+
 - after that type in `sudo ls -la /sys/bus/usb/drivers/option/` and wait till next info will appear:
-<!--
+
+<details>
+
 ```
 total 0
 drwxr-xr-x  2 root root    0 Jul 20 23:06 .
@@ -103,4 +114,4 @@ lrwxrwxrwx  1 root root    0 Jul 20 23:06 module -> ../../../../module/usbserial
 --w-------  1 root root 4096 Jul 20 23:06 unbind
 
 ```
--->
+</details>
