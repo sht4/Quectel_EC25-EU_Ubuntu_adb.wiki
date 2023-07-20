@@ -31,3 +31,30 @@ Then I tried to find any adb devices with command `$ adb devices`:
 
 ![alt text](https://github.com/sht4/Quectel_EC25-EU_Ubuntu_adb/blob/main/res/4.jpg)
 
+**_Step 3_**
+
+Checking EC25-EU module recognition by kernel:
+- plug in your module;
+- wait a bit, then type in `lsudb`, until you can see
+
+`Bus 001 Device 062: ID 2c7c:0125 Quectel Wireless Solutions Co., Ltd. EC25 LTE modem`
+- type in `sudo dmesg` and try to find down below info:
+```
+[259288.882333] pci_bus 0000:3b: Allocating resources
+[259300.437307] usb 1-9: new high-speed USB device number 63 using xhci_hcd
+[259300.595383] usb 1-9: New USB device found, idVendor=2c7c, idProduct=0125, bcdDevice= 3.18
+[259300.595400] usb 1-9: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[259300.595406] usb 1-9: Product: Android
+[259300.595411] usb 1-9: Manufacturer: Android
+[259300.602085] option 1-9:1.0: GSM modem (1-port) converter detected
+[259300.602471] usb 1-9: GSM modem (1-port) converter now attached to ttyUSB0
+[259300.603157] option 1-9:1.1: GSM modem (1-port) converter detected
+[259300.603488] usb 1-9: GSM modem (1-port) converter now attached to ttyUSB1
+[259300.604204] option 1-9:1.2: GSM modem (1-port) converter detected
+[259300.604537] usb 1-9: GSM modem (1-port) converter now attached to ttyUSB2
+[259300.605329] option 1-9:1.3: GSM modem (1-port) converter detected
+[259300.605650] usb 1-9: GSM modem (1-port) converter now attached to ttyUSB3
+[259300.606969] qmi_wwan 1-9:1.4: cdc-wdm0: USB WDM device
+[259300.607985] qmi_wwan 1-9:1.4 wwan0: register 'qmi_wwan' at usb-0000:00:14.0-9, WWAN/QMI device, 52:51:fe:c7:15:90
+
+```
