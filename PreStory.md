@@ -62,6 +62,8 @@ Checking EC25-EU module recognition by kernel:
 ```
 </details>
 
+As it told in example by [bacnh85](https://github.com/bacnh85/Quectel_Linux_ADB_Troubleshooting/tree/master#feature) about `sudo dmesg`
+
 - type in `sudo cat /sys/kernel/debug/usb/devices` and you will see next info:
 <details>
 
@@ -115,3 +117,4 @@ lrwxrwxrwx  1 root root    0 Jul 20 23:06 module -> ../../../../module/usbserial
 
 ```
 </details>
+
