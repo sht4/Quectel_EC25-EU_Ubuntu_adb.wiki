@@ -87,3 +87,19 @@ E:  Ad=88(I) Atr=02(Bulk) MxPS= 512 Ivl=0ms
 E:  Ad=05(O) Atr=02(Bulk) MxPS= 512 Ivl=0ms
 
 ```
+- after that type in `sudo ls -la /sys/bus/usb/drivers/option/` and wait till next info will appear:
+
+```
+total 0
+drwxr-xr-x  2 root root    0 Jul 20 23:06 .
+drwxr-xr-x 14 root root    0 Jul 20 16:41 ..
+lrwxrwxrwx  1 root root    0 Jul 20 23:06 1-9:1.0 -> ../../../../devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.0
+lrwxrwxrwx  1 root root    0 Jul 20 23:06 1-9:1.1 -> ../../../../devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.1
+lrwxrwxrwx  1 root root    0 Jul 20 23:06 1-9:1.2 -> ../../../../devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.2
+lrwxrwxrwx  1 root root    0 Jul 20 23:06 1-9:1.3 -> ../../../../devices/pci0000:00/0000:00:14.0/usb1/1-9/1-9:1.3
+--w-------  1 root root 4096 Jul 20 23:06 bind
+lrwxrwxrwx  1 root root    0 Jul 20 23:06 module -> ../../../../module/usbserial
+--w-------  1 root root 4096 Jul 20 23:06 uevent
+--w-------  1 root root 4096 Jul 20 23:06 unbind
+
+```
