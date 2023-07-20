@@ -62,11 +62,7 @@ Checking EC25-EU module recognition by kernel:
 ```
 </details>
 
-As it told in example by [bacnh85](https://github.com/bacnh85/Quectel_Linux_ADB_Troubleshooting/tree/master#feature) about `sudo dmesg`,
-
-it has allready five(ttyUSB0-ttyUSB4) devices, but my kernel
-
-could recognise only four of them(ttyUSB0-ttyUSB3).
+As it told in example by [bacnh85](https://github.com/bacnh85/Quectel_Linux_ADB_Troubleshooting/tree/master#feature) about `sudo dmesg`, it has allready five ttyUSB0-4 devices, but my kernel could recognise only four of them ttyUSB0-3. So the main mistake I should find from this moment. But the example above have all advices for different version of kernel.
 
 - type in `sudo cat /sys/kernel/debug/usb/devices` and you will see next info:
 <details>
